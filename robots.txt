@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seomagicianph07-design.github.io/visions-mental-healt-77978/sitemap.xml
